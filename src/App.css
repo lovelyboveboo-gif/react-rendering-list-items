@@ -1,0 +1,74 @@
+/* ฟอนต์ Kanit ให้ใกล้เคียงกับรูปตัวอย่าง */
+@import url("https://fonts.googleapis.com/css2?family=Kanit&display=swap");
+
+/* พื้นหลังสีอ่อนเต็มหน้าจอ */
+body {
+  margin: 0;
+  background-color: #fdfbfb;
+}
+
+/* รายการภาพยนตร์: เรียงการ์ดจากบนลงล่าง และอยู่กึ่งกลางหน้า */
+.movie-list-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+  padding: 48px 16px;
+  font-family: "Kanit", sans-serif;
+  color: #000;
+}
+
+.movie-list-title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+/* การ์ดแต่ละใบ: รูปอยู่ซ้าย รายละเอียดอยู่ขวา */
+.movie-card {
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+  max-width: 360px;
+  padding: 14px 12px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* รูปหน้าปก: สี่เหลี่ยมจัตุรัส มุมโค้ง ครอปรูปโดยไม่เสียสัดส่วน */
+.movie-image {
+  flex-shrink: 0;
+  width: 82px;
+  height: 82px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.movie-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.movie-detail p {
+  margin: 0;
+}
+
+/* หมวดหมู่: ป้ายสีส้มอ่อนเรียงต่อกัน ถ้าที่ไม่พอให้ขึ้นบรรทัดใหม่ */
+.movie-genres {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.movie-genre {
+  padding: 0 10px;
+  border-radius: 8px;
+  background-color: #e0ac9b;
+  font-size: 13px;
+  line-height: 22px;
+}
